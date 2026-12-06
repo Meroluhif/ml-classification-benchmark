@@ -66,9 +66,3 @@ Bu sonuçlar projenin ilk notebook çalışmasından gelmektedir. Karar eşiği 
 - Bu çalışma bir makine öğrenmesi karşılaştırmasıdır. Klinik tanı veya karar desteği için kullanılamaz.
 - Hold-out ayarı tek bir bölünme üzerinde yapılmıştır. İç içe çapraz doğrulama, daha sağlam bir tahmin için bir sonraki adım olabilir.
 
-## Kaynaklar
-
-- Cortez, P., & Silva, A. (2008). *Using Data Mining to Predict Secondary School Student Performance.*
-- Chawla, N. V., et al. (2002). *SMOTE: Synthetic Minority Over-sampling Technique.* JAIR.
-- Youden, W. J. (1950). *Index for rating diagnostic tests.* Cancer.
-- Scikit-learn, imbalanced-learn ve XGBoost belgeleri.
