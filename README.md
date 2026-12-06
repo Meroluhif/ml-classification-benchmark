@@ -47,15 +47,18 @@ python main.py mental-health --data data/Teen_Mental_Health_Dataset.csv
 - `roc_pr_curves.png`: ROC ve Precision-Recall eğrileri
 - `confusion_matrices.png`: her model için karmaşıklık matrisi
 
-## Sonuçlar
+### Ön çalışma: notebook sonuçları (5 katlı CV + SMOTE)
 
-Sonuçları kendi çalıştırmanızdan sonra buraya ekleyin.
+Bu sonuçlar projenin ilk notebook çalışmasından gelmektedir. Karar eşiği tüm veri üzerinde seçildiği için kesinlik ve F1 değerleri iyimser olabilir. PR-AUC bu çalışmada hesaplanmamıştır. Bu sonuçlar yukarıdaki hold-out protokolüyle doğrudan karşılaştırılamaz.
 
-**Ergen ruh sağlığı (hold-out, PR-AUC'a göre sıralı)**
-
-| Model | ROC-AUC | PR-AUC | Kesinlik | Duyarlılık | F1 |
-|---|---|---|---|---|---|
-| _(çalıştırdıktan sonra doldurun)_ | | | | | |
+| Model | ROC-AUC | Kesinlik | Duyarlılık | F1 |
+|---|---|---|---|---|
+| Neural Network | 0.9780 | 0.2439 | 0.9677 | 0.3896 |
+| SVM | 0.9763 | 0.2344 | 0.9677 | 0.3774 |
+| ExtraTrees | 0.9601 | 0.1667 | 0.9355 | 0.2829 |
+| XGBoost | 0.9589 | 0.2180 | 0.9355 | 0.3537 |
+| Gradient Boosting | 0.9254 | 0.1656 | 0.8387 | 0.2766 |
+| Voting Classifier | 0.9205 | 0.1898 | 0.8387 | 0.3095 |
 
 ## Sınırlılıklar
 
